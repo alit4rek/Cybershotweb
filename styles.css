@@ -266,7 +266,7 @@ footer p { margin: 0; }
   .dl-grid { grid-template-columns: 1fr; }
   .feat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .topbar nav { display: none; }
-  .topbar .btn { margin-left: auto; }
+  .topbar-actions { margin-left: auto; }
 }
 @media (max-width: 520px) {
   .stats div { padding: 12px 2px; }
@@ -279,6 +279,30 @@ footer p { margin: 0; }
   .float-tag { font-size: 9px; }
   .btn-big { width: 100%; }
 }
+/* ── Language switch (EN / AR) ── */
+.topbar-actions { display: flex; align-items: center; gap: 10px; }
+.lang-btn {
+  font-family: var(--display); font-size: 12px; font-weight: 700; letter-spacing: 0;
+  padding: 9px 14px; border-radius: 8px; cursor: pointer;
+  border: 1px solid rgba(0, 245, 255, .45); background: rgba(0, 245, 255, .07); color: var(--cyan);
+  transition: background .2s, box-shadow .2s;
+}
+.lang-btn:hover { background: rgba(0, 245, 255, .16); box-shadow: 0 0 18px rgba(0, 245, 255, .35); }
+
+/* Arabic text: use the Cairo font and drop the Latin letter spacing */
+html[lang="ar"] { --display: 'Cairo', 'Segoe UI', Tahoma, sans-serif; --body: 'Cairo', 'Segoe UI', Tahoma, sans-serif; }
+html[lang="ar"] .brand, html[lang="ar"] h1.glitch { font-family: 'Orbitron', ui-monospace, monospace; }
+html[lang="ar"] h1.glitch { letter-spacing: .06em; }
+html[dir="rtl"] .btn, html[dir="rtl"] .kicker, html[dir="rtl"] .chip, html[dir="rtl"] .topbar nav,
+html[dir="rtl"] .stats span, html[dir="rtl"] .hero-facts, html[dir="rtl"] .hero-sub,
+html[dir="rtl"] .float-tag, html[dir="rtl"] .wep b, html[dir="rtl"] .feat h3,
+html[dir="rtl"] .section h2, html[dir="rtl"] .cta h2, html[dir="rtl"] .dl-head h3 { letter-spacing: 0; }
+html[dir="rtl"] .hero-ar { font-family: 'Orbitron', ui-monospace, monospace; font-size: 13px; letter-spacing: .2em; }
+html[dir="rtl"] .dl-steps { padding-left: 0; padding-right: 20px; }
+html[dir="rtl"] .stats div { margin-left: 0; margin-right: -1px; }
+html[dir="rtl"] .stats div:first-child { margin-right: 0; border-radius: 0 12px 12px 0; }
+html[dir="rtl"] .stats div:last-child { border-radius: 12px 0 0 12px; }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
   html { scroll-behavior: auto; }

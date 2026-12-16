@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -11,7 +11,7 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@500;600;700&family=Cairo:wght@500;700;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -26,39 +26,42 @@
       <span>CYBER<b>SHOT</b></span>
     </a>
     <nav>
-      <a href="#download">Download</a>
-      <a href="#features">Features</a>
-      <a href="#weapons">Weapons</a>
+      <a href="#download" data-i18n="navDownload">Download</a>
+      <a href="#features" data-i18n="navFeatures">Features</a>
+      <a href="#weapons" data-i18n="navWeapons">Weapons</a>
     </nav>
-    <a class="btn btn-small" href="#download">PLAY FREE</a>
+    <div class="topbar-actions">
+      <button class="lang-btn" id="langBtn" type="button" lang="ar" aria-label="Switch to Arabic">العربية</button>
+      <a class="btn btn-small" href="#download" data-i18n="playFree">PLAY FREE</a>
+    </div>
   </header>
 
   <main id="top">
     <!-- HERO -->
     <section class="hero">
       <div class="hero-text">
-        <span class="chip">⚡ v11 · ENHANCED EDITION</span>
+        <span class="chip" data-i18n="chip">⚡ v11 · ENHANCED EDITION</span>
         <h1 class="glitch" data-text="CYBER SHOT">CYBER<span>SHOT</span></h1>
-        <p class="hero-sub">THE FUTURE SHOOTING GAME</p>
-        <p class="hero-ar" lang="ar" dir="rtl">لعبة الشوت المستقبلية</p>
-        <p class="hero-desc">
+        <p class="hero-sub" data-i18n="heroSub">THE FUTURE SHOOTING GAME</p>
+        <p class="hero-ar" lang="ar" dir="rtl" data-i18n="heroAr">لعبة الشوت المستقبلية</p>
+        <p class="hero-desc" data-i18n="heroDesc">
           Aim, fire, reload. Hit the targets, keep your streak alive and climb the
           waves. Bosses, power-ups and 13 weapons are waiting.
         </p>
         <div class="hero-actions">
           <a class="btn btn-cyan" href="https://github.com/alit4rek/Cybershotweb/releases/latest/download/Cyber-Shot-Setup.exe" data-download>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.6 10.9 4.5v7H3V5.6zM12.1 4.3 21 3v8.5h-8.9V4.3zM3 12.7h7.9v7L3 18.6v-5.9zM12.1 12.7H21V21l-8.9-1.3v-7z"/></svg>
-            WINDOWS
+            <span data-i18n="btnWindows">WINDOWS</span>
           </a>
           <a class="btn btn-pink" href="https://github.com/alit4rek/Cybershotweb/releases/latest/download/Cyber-Shot.apk" data-download>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2.4a.6.6 0 0 1 .8-.2.6.6 0 0 1 .2.8L8 4.4a5.6 5.6 0 0 1 4-.1c1.4 0 2.8.1 4 .1l-.8-1.4a.6.6 0 0 1 .2-.8.6.6 0 0 1 .8.2l1 1.7A4.6 4.6 0 0 1 19.5 8h-15a4.6 4.6 0 0 1 2.3-3.9l-1-1.7zM8.6 6.3a.7.7 0 1 0 0-1.4.7.7 0 0 0 0 1.4zm6.8 0a.7.7 0 1 0 0-1.4.7.7 0 0 0 0 1.4zM4.5 9h15v9.3a1.7 1.7 0 0 1-1.7 1.7h-1.2v2a1.2 1.2 0 0 1-2.4 0v-2H9.8v2a1.2 1.2 0 0 1-2.4 0v-2H6.2A1.7 1.7 0 0 1 4.5 18.3V9zm-2.3.5c.7 0 1.2.5 1.2 1.2v5.6a1.2 1.2 0 0 1-2.4 0v-5.6c0-.7.5-1.2 1.2-1.2zm19.6 0c.7 0 1.2.5 1.2 1.25v5.6a1.2 1.2 0 0 1-2.4 0v-5.6c0-.7.5-1.2 1.2-1.2z"/></svg>
-            ANDROID
+            <span data-i18n="btnAndroid">ANDROID</span>
           </a>
         </div>
         <ul class="hero-facts">
-          <li>FREE</li>
-          <li>OFFLINE PLAY</li>
-          <li>AR / EN</li>
+          <li data-i18n="factFree">FREE</li>
+          <li data-i18n="factOffline">OFFLINE PLAY</li>
+          <li data-i18n="factLangs">AR / EN</li>
         </ul>
       </div>
 
@@ -67,44 +70,44 @@
         <div class="ring ring-2"></div>
         <div class="reticle">⌖</div>
         <div class="float-tag tag-1">🎯 +250</div>
-        <div class="float-tag tag-2">🔥 RAPID FIRE!</div>
-        <div class="float-tag tag-3">💣 BOMB!</div>
+        <div class="float-tag tag-2" data-i18n="tagRapid">🔥 RAPID FIRE!</div>
+        <div class="float-tag tag-3" data-i18n="tagBomb">💣 BOMB!</div>
         <img class="hero-char" src="assets/hero-character.png" alt="" draggable="false" />
       </div>
     </section>
 
     <!-- STATS -->
     <section class="stats" aria-label="Game in numbers">
-      <div><b>13</b><span>WEAPONS</span></div>
-      <div><b>8</b><span>GAME MODES</span></div>
-      <div><b>5</b><span>BOSSES</span></div>
-      <div><b>12</b><span>BADGES</span></div>
-      <div><b>2</b><span>PLAYERS</span></div>
+      <div><b>13</b><span data-i18n="statWeapons">WEAPONS</span></div>
+      <div><b>8</b><span data-i18n="statModes">GAME MODES</span></div>
+      <div><b>5</b><span data-i18n="statBosses">BOSSES</span></div>
+      <div><b>12</b><span data-i18n="statBadges">BADGES</span></div>
+      <div><b>2</b><span data-i18n="statPlayers">PLAYERS</span></div>
     </section>
 
     <!-- DOWNLOAD -->
     <section id="download" class="section">
-      <p class="kicker">// GET THE GAME</p>
-      <h2>DOWNLOAD <span>CYBER SHOT</span></h2>
-      <p class="section-lead">Pick your platform. Both versions are the same game.</p>
+      <p class="kicker" data-i18n="dlKicker">// GET THE GAME</p>
+      <h2 data-i18n="dlTitle">DOWNLOAD <span>CYBER SHOT</span></h2>
+      <p class="section-lead" data-i18n="dlLead">Pick your platform. Both versions are the same game.</p>
 
       <div class="dl-grid">
         <article class="dl-card cyan">
           <div class="dl-head">
             <svg class="dl-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.6 10.9 4.5v7H3V5.6zM12.1 4.3 21 3v8.5h-8.9V4.3zM3 12.7h7.9v7L3 18.6v-5.9zM12.1 12.7H21V21l-8.9-1.3v-7z"/></svg>
             <div>
-              <h3>WINDOWS</h3>
-              <p>Windows 10 / 11 · 64-bit</p>
+              <h3 data-i18n="winTitle">WINDOWS</h3>
+              <p data-i18n="winReq">Windows 10 / 11 · 64-bit</p>
             </div>
           </div>
-          <p class="dl-desc">Install the game with the setup file, or run the single file without install.</p>
-          <a class="btn btn-cyan btn-wide" href="https://github.com/alit4rek/Cybershotweb/releases/latest/download/Cyber-Shot-Setup.exe" data-download>DOWNLOAD SETUP (.EXE)</a>
-          <a class="btn btn-ghost btn-wide" href="https://github.com/alit4rek/Cybershotweb/releases/latest/download/Cyber-Shot-Portable.exe" data-download>PORTABLE (.EXE) · NO INSTALL</a>
+          <p class="dl-desc" data-i18n="winDesc">Install the game with the setup file, or run the single file without install.</p>
+          <a class="btn btn-cyan btn-wide" href="https://github.com/alit4rek/Cybershotweb/releases/latest/download/Cyber-Shot-Setup.exe" data-download data-i18n="btnSetup">DOWNLOAD SETUP (.EXE)</a>
+          <a class="btn btn-ghost btn-wide" href="https://github.com/alit4rek/Cybershotweb/releases/latest/download/Cyber-Shot-Portable.exe" data-download data-i18n="btnPortable">PORTABLE (.EXE) · NO INSTALL</a>
           <p class="dl-status" data-status></p>
           <ol class="dl-steps">
-            <li>Open the file you downloaded.</li>
-            <li>If Windows shows a blue warning, click <b>More info</b>, then <b>Run anyway</b>.</li>
-            <li>Start the game from the new shortcut or file.</li>
+            <li data-i18n="winStep1">Open the file you downloaded.</li>
+            <li data-i18n="winStep2">If Windows shows a blue warning, click <b>More info</b>, then <b>Run anyway</b>.</li>
+            <li data-i18n="winStep3">Start the game from the new shortcut or file.</li>
           </ol>
         </article>
 
@@ -112,17 +115,17 @@
           <div class="dl-head">
             <svg class="dl-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2.4a.6.6 0 0 1 .8-.2.6.6 0 0 1 .2.8L8 4.4a5.6 5.6 0 0 1 4-.1c1.4 0 2.8.1 4 .1l-.8-1.4a.6.6 0 0 1 .2-.8.6.6 0 0 1 .8.2l1 1.7A4.6 4.6 0 0 1 19.5 8h-15a4.6 4.6 0 0 1 2.3-3.9l-1-1.7zM8.6 6.3a.7.7 0 1 0 0-1.4.7.7 0 0 0 0 1.4zm6.8 0a.7.7 0 1 0 0-1.4.7.7 0 0 0 0 1.4zM4.5 9h15v9.3a1.7 1.7 0 0 1-1.7 1.7h-1.2v2a1.2 1.2 0 0 1-2.4 0v-2H9.8v2a1.2 1.2 0 0 1-2.4 0v-2H6.2A1.7 1.7 0 0 1 4.5 18.3V9zm-2.3.5c.7 0 1.2.5 1.2 1.2v5.6a1.2 1.2 0 0 1-2.4 0v-5.6c0-.7.5-1.2 1.2-1.2zm19.6 0c.7 0 1.2.5 1.2 1.25v5.6a1.2 1.2 0 0 1-2.4 0v-5.6c0-.7.5-1.2 1.2-1.2z"/></svg>
             <div>
-              <h3>ANDROID</h3>
-              <p>Android 7.0 and newer</p>
+              <h3 data-i18n="androidTitle">ANDROID</h3>
+              <p data-i18n="androidReq">Android 7.0 and newer</p>
             </div>
           </div>
-          <p class="dl-desc">Tap the targets with your finger. The gun reloads by itself.</p>
-          <a class="btn btn-pink btn-wide" href="https://github.com/alit4rek/Cybershotweb/releases/latest/download/Cyber-Shot.apk" data-download>DOWNLOAD APK</a>
+          <p class="dl-desc" data-i18n="androidDesc">Tap the targets with your finger. The gun reloads by itself.</p>
+          <a class="btn btn-pink btn-wide" href="https://github.com/alit4rek/Cybershotweb/releases/latest/download/Cyber-Shot.apk" data-download data-i18n="btnApk">DOWNLOAD APK</a>
           <p class="dl-status" data-status></p>
           <ol class="dl-steps">
-            <li>Open the APK file you downloaded.</li>
-            <li>If the phone asks, allow installs from this source in Settings.</li>
-            <li>Install, then open <b>Cyber Shot</b>.</li>
+            <li data-i18n="androidStep1">Open the APK file you downloaded.</li>
+            <li data-i18n="androidStep2">If the phone asks, allow installs from this source in Settings.</li>
+            <li data-i18n="androidStep3">Install, then open <b>Cyber Shot</b>.</li>
           </ol>
         </article>
       </div>
@@ -130,45 +133,45 @@
 
     <!-- FEATURES -->
     <section id="features" class="section">
-      <p class="kicker">// WHY PLAY</p>
-      <h2>GAME <span>FEATURES</span></h2>
+      <p class="kicker" data-i18n="featKicker">// WHY PLAY</p>
+      <h2 data-i18n="featTitle">GAME <span>FEATURES</span></h2>
       <div class="feat-grid">
-        <article class="feat"><div class="feat-ico">🎮</div><h3>8 GAME MODES</h3><p>Classic, Blitz, Endless, Survival, Zen, Hardcore, Time Attack and Boss Rush.</p></article>
-        <article class="feat"><div class="feat-ico">🎯</div><h3>13 WEAPONS</h3><p>From the Pistol to the Nuke. Each one has its own sound, power and upgrades.</p></article>
-        <article class="feat"><div class="feat-ico">⚡</div><h3>5 SKILLS</h3><p>Slow-Mo, Rapid Fire, Auto-Aim, Shield and Bomb. Use them when the wave gets hard.</p></article>
-        <article class="feat"><div class="feat-ico">👹</div><h3>BOSS FIGHTS</h3><p>5 boss types with more health each wave. Boss Rush gives you one in every wave.</p></article>
-        <article class="feat"><div class="feat-ico">👥</div><h3>2 PLAYERS</h3><p>Two players on one device, or an online match with a 5-letter room code.</p></article>
-        <article class="feat"><div class="feat-ico">🏆</div><h3>BADGES &amp; RANKS</h3><p>12 badges, daily challenges, a lucky wheel, loot boxes and the Royal Pass.</p></article>
-        <article class="feat"><div class="feat-ico">🔥</div><h3>COMBO &amp; STREAKS</h3><p>Hit targets without a miss. Your score goes up to ×4 with a long streak.</p></article>
-        <article class="feat"><div class="feat-ico">🌍</div><h3>ARABIC &amp; ENGLISH</h3><p>Full Arabic and English text, with a guide that fits your phone or your PC.</p></article>
+        <article class="feat"><div class="feat-ico">🎮</div><h3 data-i18n="f1t">8 GAME MODES</h3><p data-i18n="f1d">Classic, Blitz, Endless, Survival, Zen, Hardcore, Time Attack and Boss Rush.</p></article>
+        <article class="feat"><div class="feat-ico">🎯</div><h3 data-i18n="f2t">13 WEAPONS</h3><p data-i18n="f2d">From the Pistol to the Nuke. Each one has its own sound, power and upgrades.</p></article>
+        <article class="feat"><div class="feat-ico">⚡</div><h3 data-i18n="f3t">5 SKILLS</h3><p data-i18n="f3d">Slow-Mo, Rapid Fire, Auto-Aim, Shield and Bomb. Use them when the wave gets hard.</p></article>
+        <article class="feat"><div class="feat-ico">👹</div><h3 data-i18n="f4t">BOSS FIGHTS</h3><p data-i18n="f4d">5 boss types with more health each wave. Boss Rush gives you one in every wave.</p></article>
+        <article class="feat"><div class="feat-ico">👥</div><h3 data-i18n="f5t">2 PLAYERS</h3><p data-i18n="f5d">Two players on one device, or an online match with a 5-letter room code.</p></article>
+        <article class="feat"><div class="feat-ico">🏆</div><h3 data-i18n="f6t">BADGES &amp; RANKS</h3><p data-i18n="f6d">12 badges, daily challenges, a lucky wheel, loot boxes and the Royal Pass.</p></article>
+        <article class="feat"><div class="feat-ico">🔥</div><h3 data-i18n="f7t">COMBO &amp; STREAKS</h3><p data-i18n="f7d">Hit targets without a miss. Your score goes up to ×4 with a long streak.</p></article>
+        <article class="feat"><div class="feat-ico">🌍</div><h3 data-i18n="f8t">ARABIC &amp; ENGLISH</h3><p data-i18n="f8d">Full Arabic and English text, with a guide that fits your phone or your PC.</p></article>
       </div>
     </section>
 
     <!-- WEAPONS -->
     <section id="weapons" class="section">
-      <p class="kicker">// YOUR ARSENAL</p>
-      <h2>CHOOSE YOUR <span>WEAPON</span></h2>
+      <p class="kicker" data-i18n="wepKicker">// YOUR ARSENAL</p>
+      <h2 data-i18n="wepTitle">CHOOSE YOUR <span>WEAPON</span></h2>
       <div class="wep-grid">
-        <div class="wep" style="--c:#00f5ff"><span>🔫</span><b>PISTOL</b><i>Default · accurate</i></div>
-        <div class="wep" style="--c:#ff6b35"><span>💥</span><b>SHOTGUN</b><i>High damage</i></div>
-        <div class="wep" style="--c:#ffbe0b"><span>⚡</span><b>SMG</b><i>Fast and many shots</i></div>
-        <div class="wep" style="--c:#8040ff"><span>🎯</span><b>SNIPER</b><i>One shot is enough</i></div>
-        <div class="wep" style="--c:#00ff88"><span>🔆</span><b>LASER</b><i>No reload wait</i></div>
-        <div class="wep" style="--c:#ff006e"><span>🚀</span><b>ROCKET</b><i>Big explosion</i></div>
-        <div class="wep" style="--c:#00cfff"><span>🌀</span><b>PLASMA</b><i>Hits many targets</i></div>
-        <div class="wep" style="--c:#ff4400"><span>🔥</span><b>MINIGUN</b><i>Non-stop barrage</i></div>
-        <div class="wep" style="--c:#ffee00"><span>🌩️</span><b>THUNDER</b><i>Electric bolt</i></div>
-        <div class="wep" style="--c:#aaeeff"><span>❄️</span><b>FREEZE</b><i>Stops the targets</i></div>
-        <div class="wep" style="--c:#aaff00"><span>☢️</span><b>NUKE</b><i>Clears the room</i></div>
-        <div class="wep" style="--c:#ff4400"><span>🐉</span><b>DRAGON</b><i>Burns every target</i></div>
-        <div class="wep" style="--c:#ffffff"><span>⚡</span><b>RAILGUN</b><i>Pierces everything</i></div>
+        <div class="wep" style="--c:#00f5ff"><span>🔫</span><b data-i18n="w1n">PISTOL</b><i data-i18n="w1d">Default · accurate</i></div>
+        <div class="wep" style="--c:#ff6b35"><span>💥</span><b data-i18n="w2n">SHOTGUN</b><i data-i18n="w2d">High damage</i></div>
+        <div class="wep" style="--c:#ffbe0b"><span>⚡</span><b data-i18n="w3n">SMG</b><i data-i18n="w3d">Fast and many shots</i></div>
+        <div class="wep" style="--c:#8040ff"><span>🎯</span><b data-i18n="w4n">SNIPER</b><i data-i18n="w4d">One shot is enough</i></div>
+        <div class="wep" style="--c:#00ff88"><span>🔆</span><b data-i18n="w5n">LASER</b><i data-i18n="w5d">No reload wait</i></div>
+        <div class="wep" style="--c:#ff006e"><span>🚀</span><b data-i18n="w6n">ROCKET</b><i data-i18n="w6d">Big explosion</i></div>
+        <div class="wep" style="--c:#00cfff"><span>🌀</span><b data-i18n="w7n">PLASMA</b><i data-i18n="w7d">Hits many targets</i></div>
+        <div class="wep" style="--c:#ff4400"><span>🔥</span><b data-i18n="w8n">MINIGUN</b><i data-i18n="w8d">Non-stop barrage</i></div>
+        <div class="wep" style="--c:#ffee00"><span>🌩️</span><b data-i18n="w9n">THUNDER</b><i data-i18n="w9d">Electric bolt</i></div>
+        <div class="wep" style="--c:#aaeeff"><span>❄️</span><b data-i18n="w10n">FREEZE</b><i data-i18n="w10d">Stops the targets</i></div>
+        <div class="wep" style="--c:#aaff00"><span>☢️</span><b data-i18n="w11n">NUKE</b><i data-i18n="w11d">Clears the room</i></div>
+        <div class="wep" style="--c:#ff4400"><span>🐉</span><b data-i18n="w12n">DRAGON</b><i data-i18n="w12d">Burns every target</i></div>
+        <div class="wep" style="--c:#ffffff"><span>⚡</span><b data-i18n="w13n">RAILGUN</b><i data-i18n="w13d">Pierces everything</i></div>
       </div>
     </section>
 
     <!-- CTA -->
     <section class="cta">
-      <h2>READY TO <span>SHOOT?</span></h2>
-      <a class="btn btn-cyan btn-big" href="#download">DOWNLOAD NOW</a>
+      <h2 data-i18n="ctaTitle">READY TO <span>SHOOT?</span></h2>
+      <a class="btn btn-cyan btn-big" href="#download" data-i18n="ctaBtn">DOWNLOAD NOW</a>
     </section>
   </main>
 
@@ -177,7 +180,7 @@
       <img src="assets/app-icon.png" alt="" width="28" height="28" />
       <span>CYBER<b>SHOT</b></span>
     </div>
-    <p>© 2026 Cyber Shot · The Future Shooting Game</p>
+    <p data-i18n="footer">© 2026 Cyber Shot · The Future Shooting Game</p>
   </footer>
 
   <script src="app.js"></script>
